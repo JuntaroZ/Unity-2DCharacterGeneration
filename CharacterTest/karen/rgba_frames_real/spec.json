@@ -1,0 +1,94 @@
+{
+  "atlas": "generated/atlas_v2.png",
+  "canvas_px": [
+    640,
+    544
+  ],
+  "fps": 60,
+  "translations_px": [
+    [
+      62,
+      20
+    ],
+    [
+      90,
+      20
+    ],
+    [
+      94,
+      20
+    ],
+    [
+      94,
+      20
+    ],
+    [
+      132,
+      20
+    ],
+    [
+      94,
+      20
+    ]
+  ],
+  "sequence": [
+    [
+      0,
+      0.3
+    ],
+    [
+      1,
+      0.1
+    ],
+    [
+      2,
+      0.08
+    ],
+    [
+      3,
+      0.07
+    ],
+    [
+      4,
+      0.1
+    ],
+    [
+      3,
+      0.07
+    ],
+    [
+      5,
+      0.1
+    ],
+    [
+      1,
+      0.1
+    ],
+    [
+      0,
+      0.3
+    ]
+  ],
+  "inputs": {
+    "primary": "sources/idie.png",
+    "supporting": "sources/image.png",
+    "path_note": "Document relative source directory absent; same-named files beside attached documents used. Workspace primary copy SHA256 matches."
+  },
+  "user_override": "Photorealistic adult interpretation supersedes anime drawing style; original design and proportions remain reference. Start/end use same realistic pose PNG.",
+  "design_assumptions": {
+    "loop": true,
+    "direction": "screen right",
+    "support": "anatomical right rear forefoot",
+    "step": "small forward anatomical left step",
+    "unique_poses": 6
+  },
+  "alpha_normalization": {
+    "method": "LUT of supplied alpha only; <=4 to 0; >=245 to 255; remaining linear",
+    "no_rgb_colorkey": true
+  },
+  "alignment": "Manual rear right forefoot contact estimates in cell pixels. Translation only; no per-frame scaling or mirroring. Initial silhouette center positioned at x320.",
+  "unverified": [
+    "Unity integration",
+    "measured 3D bone lengths"
+  ]
+}

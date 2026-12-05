@@ -36,5 +36,10 @@ public class SandboxController : MonoBehaviour
             // ローキックのダメージ処理
             animator.SetTrigger("low_damage");
         }
+        else if (other.CompareTag("AttackHitBox"))
+        {
+            Debug.Log("金槌が当たった");
+            animator.SetTrigger("bakuhatu");
+        }
     }    
 }

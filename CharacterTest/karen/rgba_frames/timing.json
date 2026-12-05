@@ -1,0 +1,463 @@
+{
+  "reference": "sources/idie.png",
+  "support_reference": "sources/image.png",
+  "reference_roles": "idie.png: primary face/body/scale/rendering/start; image.png: clothing/color/details ONLY",
+  "reference_path_resolution": "document relative subfolder absent; same named files beside attached instructions used",
+  "motion": "anatomical right straight to screen right; rear right forefoot pivot; front anatomical left leg with strap takes small step",
+  "source_instructions": [
+    "sources/キャラクター動画制作_共通事項.md",
+    "sources/キャラクター動画制作_右パンチ事項.md"
+  ],
+  "sheet": "generated/sheet_v3.png",
+  "canvas": [
+    900,
+    600
+  ],
+  "reference_scale": 0.25,
+  "common_offset": [
+    349,
+    55
+  ],
+  "reference_contact_scaled": [
+    21.25,
+    480
+  ],
+  "generated_contacts": [
+    [
+      288,
+      488
+    ],
+    [
+      288,
+      488
+    ],
+    [
+      257,
+      490
+    ],
+    [
+      241,
+      490
+    ]
+  ],
+  "landmarks": [
+    {
+      "R_shoulder": [
+        272,
+        563
+      ],
+      "R_elbow": [
+        204,
+        803
+      ],
+      "R_wrist": [
+        361,
+        660
+      ],
+      "R_fist": [
+        433,
+        574
+      ],
+      "L_shoulder": [
+        526,
+        568
+      ],
+      "L_elbow": [
+        660,
+        807
+      ],
+      "L_wrist": [
+        657,
+        662
+      ],
+      "L_fist": [
+        617,
+        565
+      ],
+      "R_hip": [
+        292,
+        1040
+      ],
+      "R_knee": [
+        264,
+        1360
+      ],
+      "R_ankle": [
+        215,
+        1680
+      ],
+      "R_toe": [
+        85,
+        1898
+      ],
+      "R_heel": [
+        135,
+        1780
+      ],
+      "R_contact": [
+        85,
+        1920
+      ],
+      "L_hip": [
+        505,
+        1080
+      ],
+      "L_knee": [
+        655,
+        1370
+      ],
+      "L_ankle": [
+        666,
+        1690
+      ],
+      "L_toe": [
+        740,
+        1895
+      ],
+      "L_heel": [
+        627,
+        1835
+      ],
+      "neck": [
+        422,
+        504
+      ],
+      "pelvis": [
+        420,
+        970
+      ],
+      "head_top": [
+        467,
+        264
+      ],
+      "chin": [
+        530,
+        504
+      ]
+    },
+    {
+      "R_shoulder": [
+        345,
+        136
+      ],
+      "R_elbow": [
+        325,
+        190
+      ],
+      "R_wrist": [
+        369,
+        155
+      ],
+      "R_fist": [
+        390,
+        132
+      ],
+      "L_shoulder": [
+        413,
+        151
+      ],
+      "L_elbow": [
+        441,
+        197
+      ],
+      "L_wrist": [
+        441,
+        155
+      ],
+      "L_fist": [
+        438,
+        133
+      ],
+      "R_hip": [
+        343,
+        274
+      ],
+      "R_knee": [
+        339,
+        351
+      ],
+      "R_ankle": [
+        296,
+        430
+      ],
+      "R_toe": [
+        288,
+        486
+      ],
+      "L_hip": [
+        395,
+        274
+      ],
+      "L_knee": [
+        442,
+        349
+      ],
+      "L_ankle": [
+        450,
+        431
+      ],
+      "L_toe": [
+        460,
+        480
+      ]
+    },
+    {
+      "R_shoulder": [
+        358,
+        137
+      ],
+      "R_elbow": [
+        329,
+        182
+      ],
+      "R_wrist": [
+        380,
+        158
+      ],
+      "R_fist": [
+        401,
+        145
+      ],
+      "L_shoulder": [
+        418,
+        148
+      ],
+      "L_elbow": [
+        438,
+        195
+      ],
+      "L_wrist": [
+        441,
+        153
+      ],
+      "L_fist": [
+        436,
+        133
+      ],
+      "R_hip": [
+        351,
+        275
+      ],
+      "R_knee": [
+        342,
+        351
+      ],
+      "R_ankle": [
+        294,
+        425
+      ],
+      "R_toe": [
+        288,
+        488
+      ],
+      "L_hip": [
+        399,
+        279
+      ],
+      "L_knee": [
+        443,
+        350
+      ],
+      "L_ankle": [
+        450,
+        432
+      ],
+      "L_toe": [
+        461,
+        480
+      ]
+    },
+    {
+      "R_shoulder": [
+        387,
+        142
+      ],
+      "R_elbow": [
+        408,
+        166
+      ],
+      "R_wrist": [
+        455,
+        149
+      ],
+      "R_fist": [
+        489,
+        143
+      ],
+      "L_shoulder": [
+        412,
+        151
+      ],
+      "L_elbow": [
+        429,
+        192
+      ],
+      "L_wrist": [
+        431,
+        155
+      ],
+      "L_fist": [
+        426,
+        135
+      ],
+      "R_hip": [
+        346,
+        292
+      ],
+      "R_knee": [
+        330,
+        356
+      ],
+      "R_ankle": [
+        271,
+        421
+      ],
+      "R_toe": [
+        257,
+        488
+      ],
+      "L_hip": [
+        401,
+        294
+      ],
+      "L_knee": [
+        447,
+        359
+      ],
+      "L_ankle": [
+        439,
+        433
+      ],
+      "L_toe": [
+        451,
+        480
+      ]
+    },
+    {
+      "R_shoulder": [
+        417,
+        141
+      ],
+      "R_elbow": [
+        475,
+        143
+      ],
+      "R_wrist": [
+        534,
+        140
+      ],
+      "R_fist": [
+        572,
+        141
+      ],
+      "L_shoulder": [
+        427,
+        150
+      ],
+      "L_elbow": [
+        440,
+        185
+      ],
+      "L_wrist": [
+        441,
+        154
+      ],
+      "L_fist": [
+        443,
+        133
+      ],
+      "R_hip": [
+        361,
+        294
+      ],
+      "R_knee": [
+        310,
+        366
+      ],
+      "R_ankle": [
+        252,
+        422
+      ],
+      "R_toe": [
+        241,
+        488
+      ],
+      "L_hip": [
+        407,
+        296
+      ],
+      "L_knee": [
+        457,
+        351
+      ],
+      "L_ankle": [
+        435,
+        433
+      ],
+      "L_toe": [
+        450,
+        480
+      ]
+    }
+  ],
+  "fps": 50,
+  "sequence": [
+    {
+      "pose": 0,
+      "seconds": 0.25
+    },
+    {
+      "pose": 1,
+      "seconds": 0.08
+    },
+    {
+      "pose": 2,
+      "seconds": 0.06
+    },
+    {
+      "pose": 3,
+      "seconds": 0.06
+    },
+    {
+      "pose": 4,
+      "seconds": 0.08
+    },
+    {
+      "pose": 3,
+      "seconds": 0.08
+    },
+    {
+      "pose": 2,
+      "seconds": 0.1
+    },
+    {
+      "pose": 1,
+      "seconds": 0.1
+    },
+    {
+      "pose": 0,
+      "seconds": 0.25
+    }
+  ],
+  "loop": "No loop requested; one action returns to exact original guard. Preview loops for convenience.",
+  "design_choices": "One right straight returning to the exact original frame; 50fps, 1.06s, no repeat in WebM. Generated poses reversed for recovery. Front foot movement and heel rotation measured from final images, not assumed from prompt.",
+  "alpha_processing": "alpha<=8 ->0, alpha>=245 ->255; others unchanged. Removes tiny alpha residue, normalizes opaque interiors. No color key.",
+  "measurement_method": "manual visual joint centers in native source/cell pixels, occluded centers are estimates; projected 2D distances, not measured 3D length. R/L connectivity tracked individually.",
+  "approved_for_encoding": true,
+  "generated_scale": 0.95,
+  "scale_basis": "All generated cells share a single 0.95 uniform scale. Initial group was about5% larger; head, torso, bent limbs and contact overlay compared. No per-frame or anisotropic scaling.",
+  "support_point_uncertainty": "Manual right forefoot visual point, approximate pixel center. Shoe perspective differs; matching the point does not assert whole shoe is fixed.",
+  "review_evidence": [
+    "review/reference_first_overlay.png",
+    "review/reference_first_pair.png",
+    "review/frames.jpg",
+    "review/anatomy_00.png",
+    "review/anatomy_01.png",
+    "review/anatomy_02.png",
+    "review/anatomy_03.png",
+    "review/anatomy_04.png",
+    "review/pose_measurements.json"
+  ],
+  "actual_video_frames": 53,
+  "actual_duration_seconds": 1.06
+}
