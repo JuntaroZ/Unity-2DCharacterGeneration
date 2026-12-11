@@ -19,8 +19,13 @@ public class aneController : MonoBehaviour
         
         if (Input.GetKeyDown(KeyCode.P))
         {
-            animator.SetTrigger("attack");
-            Debug.Log("attack triggered");
+            animator.SetTrigger("attack01");
+            Debug.Log("attack01 triggered");
+        }
+        if (Input.GetKeyDown(KeyCode.L))
+        {
+            animator.SetTrigger("attack02");
+            Debug.Log("attack02 triggered");
         }
     }
 }
